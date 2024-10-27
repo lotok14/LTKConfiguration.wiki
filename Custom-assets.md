@@ -1,5 +1,5 @@
 # Making custom assets
-1. Download the unity project from [here]()
+1. Download the unity project from [here](https://github.com/lotok14/LTKConfiguration/tree/main/Custom%20Assets%20Unity%20Project)
 2. Open it in unity and go to `CustomAssets/fuelBar` or `CustomAssets/puckBar`
  - From now on, I will refer to either of those two as xxxxBar
 3. Double click on either of the images and change the texture
