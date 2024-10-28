@@ -7,7 +7,10 @@
  - Optional: Changing the fill direction
    - On the left go to `xxxxBarCanvas/xxxxBar/xxxxBarFill`
    - On the right select the prefered `Fill Method` and `Fill Origin`
-   - Check if you're satisfied with the `Fill Amount` slider
+   - Check if you're satisfied by using the `Fill Amount` slider
+   - Remove the `xxxxBar` prefab from CustomAssets/xxxxBar
+   - Drag the entire object from the top left view to the bottom bar to create a new prefab
+   - Click on the prefab and on the bottom right select the assetBundle to be xxxxBar
 4. On the bottom, go to `StreamingAssets`
  - If there's anything in there, delete it
 5. on the top left click on `Assets/Build AssetBundles`
